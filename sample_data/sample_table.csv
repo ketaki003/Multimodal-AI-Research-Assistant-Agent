@@ -1,0 +1,4 @@
+Model,Visual Grounding Score,Context Window (Tokens)
+Gemini 1.5 Pro,94.5,2000000
+GPT-4o,93.2,128000
+Claude 3.5 Sonnet,92.8,200000

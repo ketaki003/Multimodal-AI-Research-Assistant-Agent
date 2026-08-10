@@ -1,0 +1,2 @@
+Title: Multimodal AI Research Assistant for Visual Grounding and Document Analysis
+Abstract: Recent advances in large multimodal models (LMMs) enable simultaneous reasoning over text, high-resolution imagery, and structured documents. This paper presents a single-agent framework leveraging Gemini 1.5 Pro as the core reasoning engine. We demonstrate cross-modal processing pipelines optimizing context window utilization and prompt execution. Experiments show significant improvements in visual grounding accuracy and document QA consistency.
